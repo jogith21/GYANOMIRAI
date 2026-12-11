@@ -56,7 +56,7 @@
 ## 3D Experience and Visual Architecture
 
 > [!IMPORTANT]
-> **75%+ Interactive 3D Surface Coverage without WebGL Bloat:** GYANOMIRAI delivers pointer-reactive 3D perspective tilt, dynamic radial specular sheen (`--mx` / `--my`), beveled extruded controls, and multi-layered parallax sculptures using pure **CSS 3D Transforms + [`Tilt3D.jsx`](https://github.com/GSIV2006/GYANOMIRAI/blob/main/src/components/Tilt3D.jsx) + Framer Motion** — staying crisp at 60fps on desktop and mobile while honoring `prefers-reduced-motion`.
+> **75%+ Interactive 3D Surface Coverage without WebGL Bloat:** GYANOMIRAI delivers pointer-reactive 3D perspective tilt, dynamic radial specular sheen (`--mx` / `--my`), beveled extruded controls, and multi-layered parallax sculptures using pure **CSS 3D Transforms + [`Tilt3D.jsx`](https://github.com/jogith21/GYANOMIRAI/blob/main/src/components/Tilt3D.jsx) + Framer Motion** — staying crisp at 60fps on desktop and mobile while honoring `prefers-reduced-motion`.
 
 <table>
 <thead>
@@ -71,7 +71,7 @@
 <td valign="top">
 <strong>Pointer-Reactive Depth &amp; Sheen</strong><br /><br />
 Cards, feature blocks, dashboard tiles, and milestones react live to pointer coordinates with <code>perspective(1100px)</code> rotation, beveled bottom ledges (<code>0 5px 0</code>), top inner rims, and moving radial light reflections.<br /><br />
-<a href="https://github.com/GSIV2006/GYANOMIRAI/blob/main/src/components/Tilt3D.jsx">View <code>Tilt3D.jsx</code> →</a>
+<a href="https://github.com/jogith21/GYANOMIRAI/blob/main/src/components/Tilt3D.jsx">View <code>Tilt3D.jsx</code> →</a>
 </td>
 <td valign="top">
 <strong>Velocity-Tilted Custom Cursor</strong><br /><br />
@@ -82,12 +82,12 @@ A geometric diamond reticle follows pointer momentum and morphs across states:
 <li><code>field</code> → Glowing slim I-beam caret</li>
 <li><code>pressed</code> → Spring click compression</li>
 </ul>
-<a href="https://github.com/GSIV2006/GYANOMIRAI/blob/main/src/components/Cursor.jsx">View <code>Cursor.jsx</code> →</a>
+<a href="https://github.com/jogith21/GYANOMIRAI/blob/main/src/components/Cursor.jsx">View <code>Cursor.jsx</code> →</a>
 </td>
 <td valign="top">
 <strong>Glacier-Lemon Top + Navy-Lemon Bottom</strong><br /><br />
 Top half pairs <strong>Glacier Blue</strong> with <strong>Lemon</strong> highlights, floating 3D metric tiles (<code>18</code> paths, <code>34</code> skills, <code>04</code> phases), and a 4-layer orbital sculpture. Bottom half drops across a Lemon accent line into <strong>Deep Navy</strong> staggered 3D cards.<br /><br />
-<a href="https://github.com/GSIV2006/GYANOMIRAI/blob/main/src/pages/Landing.jsx">View <code>Landing.jsx</code> →</a>
+<a href="https://github.com/jogith21/GYANOMIRAI/blob/main/src/pages/Landing.jsx">View <code>Landing.jsx</code> →</a>
 </td>
 </tr>
 </tbody>
@@ -110,7 +110,7 @@ Top half pairs <strong>Glacier Blue</strong> with <strong>Lemon</strong> highlig
 
 ## Multi-World Color System
 
-Rather than painting every route with one static palette, `themeFor(pathname)` in [`src/App.jsx`](https://github.com/GSIV2006/GYANOMIRAI/blob/main/src/App.jsx) switches intentionally across distinct visual worlds while keeping `Bricolage Grotesque`, `Plus Jakarta Sans`, `JetBrains Mono`, 3D card depth, and tactile buttons unified in [`src/styles/main.css`](https://github.com/GSIV2006/GYANOMIRAI/blob/main/src/styles/main.css).
+Rather than painting every route with one static palette, `themeFor(pathname)` in [`src/App.jsx`](https://github.com/jogith21/GYANOMIRAI/blob/main/src/App.jsx) switches intentionally across distinct visual worlds while keeping `Bricolage Grotesque`, `Plus Jakarta Sans`, `JetBrains Mono`, 3D card depth, and tactile buttons unified in [`src/styles/main.css`](https://github.com/jogith21/GYANOMIRAI/blob/main/src/styles/main.css).
 
 | Visual World | Routes | Primary Palette Swatches | Purpose &amp; Mood |
 | :--- | :--- | :--- | :--- |
@@ -126,7 +126,7 @@ Rather than painting every route with one static palette, `themeFor(pathname)` i
 ## Deterministic Planning Engine
 
 > [!NOTE]
-> **Transparent Math — Zero Hidden Models:** [`src/engine/planner.js`](https://github.com/GSIV2006/GYANOMIRAI/blob/main/src/engine/planner.js) computes every match score, priority order, and calendar duration deterministically without paid AI APIs or fabricated job-readiness promises.
+> **Transparent Math — Zero Hidden Models:** [`src/engine/planner.js`](https://github.com/jogith21/GYANOMIRAI/blob/main/src/engine/planner.js) computes every match score, priority order, and calendar duration deterministically without paid AI APIs or fabricated job-readiness promises.
 
 ```mermaid
 flowchart LR
@@ -225,7 +225,7 @@ Total Weeks     = ceil(Remaining Hours / Weekly Availability)</code></pre>
 
 ## 18-Career Catalogue and Free Library
 
-GYANOMIRAI ships in [`src/data/catalog.js`](https://github.com/GSIV2006/GYANOMIRAI/blob/main/src/data/catalog.js) with **18 individually curated career profiles**, **34 prerequisite-linked skills**, and **12 verified free primary-source learning resources** (`2026-12-04`) — explicitly labeling incomplete resource mappings instead of inventing placeholder links.
+GYANOMIRAI ships in [`src/data/catalog.js`](https://github.com/jogith21/GYANOMIRAI/blob/main/src/data/catalog.js) with **18 individually curated career profiles**, **34 prerequisite-linked skills**, and **12 verified free primary-source learning resources** (`2026-12-04`) — explicitly labeling incomplete resource mappings instead of inventing placeholder links.
 
 | Domain | Careers (`18 Total`) | Capstone Portfolio Projects |
 | :--- | :--- | :--- |
@@ -285,10 +285,10 @@ flowchart LR
 
 | SQL Script | Purpose | Execution Rule |
 | :--- | :--- | :--- |
-| [`supabase/001_schema.sql`](https://github.com/GSIV2006/GYANOMIRAI/blob/main/supabase/001_schema.sql) | 11 tables, indexes, RLS policies &amp; `save_workspace` RPC | Apply **once** on an empty database |
-| [`supabase/002_seed.sql`](https://github.com/GSIV2006/GYANOMIRAI/blob/main/supabase/002_seed.sql) | Idempotent catalogue seed generated by `npm run seed` | Re-run safely after catalogue edits |
-| [`supabase/003_verify.sql`](https://github.com/GSIV2006/GYANOMIRAI/blob/main/supabase/003_verify.sql) | Read-only schema, count &amp; constraint diagnostics | Safe to run anytime |
-| [`supabase/004_rls_test.sql`](https://github.com/GSIV2006/GYANOMIRAI/blob/main/supabase/004_rls_test.sql) | Transactional cross-user isolation &amp; stale-revision check | Automatically rolls back test rows |
+| [`supabase/001_schema.sql`](https://github.com/jogith21/GYANOMIRAI/blob/main/supabase/001_schema.sql) | 11 tables, indexes, RLS policies &amp; `save_workspace` RPC | Apply **once** on an empty database |
+| [`supabase/002_seed.sql`](https://github.com/jogith21/GYANOMIRAI/blob/main/supabase/002_seed.sql) | Idempotent catalogue seed generated by `npm run seed` | Re-run safely after catalogue edits |
+| [`supabase/003_verify.sql`](https://github.com/jogith21/GYANOMIRAI/blob/main/supabase/003_verify.sql) | Read-only schema, count &amp; constraint diagnostics | Safe to run anytime |
+| [`supabase/004_rls_test.sql`](https://github.com/jogith21/GYANOMIRAI/blob/main/supabase/004_rls_test.sql) | Transactional cross-user isolation &amp; stale-revision check | Automatically rolls back test rows |
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:e6f4fb,25:f5e642,50:0a1e3d,75:0d3b3e,90:ff6b1a,100:f472d0&height=6&section=header" alt="" width="100%" />
 
@@ -311,12 +311,12 @@ flowchart LR
 cd GYANOMIRAI
 npm install
 npm run dev</code></pre>
-<p>Vite serves the app on <code>http://localhost:3000</code> with <code>/sb</code> reverse proxy routing configured in <a href="https://github.com/GSIV2006/GYANOMIRAI/blob/main/vite.config.js"><code>vite.config.js</code></a>.</p>
+<p>Vite serves the app on <code>http://localhost:3000</code> with <code>/sb</code> reverse proxy routing configured in <a href="https://github.com/jogith21/GYANOMIRAI/blob/main/vite.config.js"><code>vite.config.js</code></a>.</p>
 </td>
 <td valign="top">
 <pre><code>VITE_SUPABASE_URL=https://YOUR_PROJECT.supabase.co
 VITE_SUPABASE_ANON_KEY=YOUR_PUBLISHABLE_KEY</code></pre>
-<p>Copy <a href="https://github.com/GSIV2006/GYANOMIRAI/blob/main/.env.example"><code>.env.example</code></a> to <code>.env.local</code>. Both legacy <code>anon</code> JWTs and new <code>sb_publishable_*</code> keys are supported.</p>
+<p>Copy <a href="https://github.com/jogith21/GYANOMIRAI/blob/main/.env.example"><code>.env.example</code></a> to <code>.env.local</code>. Both legacy <code>anon</code> JWTs and new <code>sb_publishable_*</code> keys are supported.</p>
 </td>
 </tr>
 </tbody>
@@ -409,10 +409,10 @@ GYANOMIRAI/
 <details>
 <summary><strong>Further Documentation in <code>/docs</code></strong></summary>
 
-- [`docs/PROJECT_BRIEF.md`](https://github.com/GSIV2006/GYANOMIRAI/blob/main/docs/PROJECT_BRIEF.md) — Product identity, feature specs, and UX principles
-- [`docs/ARCHITECTURE.md`](https://github.com/GSIV2006/GYANOMIRAI/blob/main/docs/ARCHITECTURE.md) — Data flow, `save_workspace` transaction semantics &amp; math
-- [`docs/TESTING.md`](https://github.com/GSIV2006/GYANOMIRAI/blob/main/docs/TESTING.md) — End-to-end manual acceptance &amp; cross-user RLS checklist
-- [`docs/BUILD_STATUS.md`](https://github.com/GSIV2006/GYANOMIRAI/blob/main/docs/BUILD_STATUS.md) — Verification status &amp; environment notes
+- [`docs/PROJECT_BRIEF.md`](https://github.com/jogith21/GYANOMIRAI/blob/main/docs/PROJECT_BRIEF.md) — Product identity, feature specs, and UX principles
+- [`docs/ARCHITECTURE.md`](https://github.com/jogith21/GYANOMIRAI/blob/main/docs/ARCHITECTURE.md) — Data flow, `save_workspace` transaction semantics &amp; math
+- [`docs/TESTING.md`](https://github.com/jogith21/GYANOMIRAI/blob/main/docs/TESTING.md) — End-to-end manual acceptance &amp; cross-user RLS checklist
+- [`docs/BUILD_STATUS.md`](https://github.com/jogith21/GYANOMIRAI/blob/main/docs/BUILD_STATUS.md) — Verification status &amp; environment notes
 
 </details>
 
