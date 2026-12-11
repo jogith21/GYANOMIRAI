@@ -18,13 +18,13 @@
     <img src="https://img.shields.io/badge/GITHUB-jogith21%2FGYANOMIRAI-0a1e3d?style=for-the-badge&logo=github&logoColor=f5e642" alt="GitHub Repository" />
   </a>
   <a href="https://github.com/jogith21/GYANOMIRAI/commits/main">
-    <img src="https://img.shields.io/github/last-commit/GSIV2006/GYANOMIRAI?style=for-the-badge&color=0d3b3e&labelColor=0a1e3d" alt="Last Commit" />
+    <img src="https://img.shields.io/github/last-commit/jogith21/GYANOMIRAI?style=for-the-badge&color=0d3b3e&labelColor=0a1e3d" alt="Last Commit" />
   </a>
   <a href="https://github.com/jogith21/GYANOMIRAI">
-    <img src="https://img.shields.io/github/repo-size/GSIV2006/GYANOMIRAI?style=for-the-badge&color=ff6b1a&labelColor=0a1e3d" alt="Repo Size" />
+    <img src="https://img.shields.io/github/repo-size/jogith21/GYANOMIRAI?style=for-the-badge&color=ff6b1a&labelColor=0a1e3d" alt="Repo Size" />
   </a>
   <a href="https://github.com/jogith21/GYANOMIRAI">
-    <img src="https://img.shields.io/github/stars/GSIV2006/GYANOMIRAI?style=for-the-badge&color=f472d0&labelColor=0c0b14" alt="GitHub Stars" />
+    <img src="https://img.shields.io/github/stars/jogith21/GYANOMIRAI?style=for-the-badge&color=f472d0&labelColor=0c0b14" alt="GitHub Stars" />
   </a>
 </p>
 
